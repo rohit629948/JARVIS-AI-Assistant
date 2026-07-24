@@ -1,0 +1,29 @@
+/envjarvis
+
+# Ignore jarvis.db
+jarvis.db
+
+# Ignore backend cookie.json
+/backend/cookie.json
+
+# Ignore backend config.py
+/backend/config.py
+
+# Virtual environment
+/envjarvis/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+tempCodeRunnerFile.py
